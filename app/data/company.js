@@ -31,11 +31,5 @@ export const company = {
     "https://www.openstreetmap.org/?mlat=23.0120197&mlon=113.1173438#map=13/23.0120/113.1173",
   positioning:
     "A Foshan-based banquet hall design and project delivery company specializing in hotel ballroom, wedding hall and high-end commercial space solutions.",
-  philosophy: "Spatial storytelling, value symbiosis",
-  proof: [
-    ["16", "In-house designers"],
-    ["12+", "Years of spatial design experience"],
-    ["1000+", "Banquet hall projects"],
-    ["21+", "Regions and project footprints"]
-  ]
+  philosophy: "Spatial storytelling, value symbiosis"
 };

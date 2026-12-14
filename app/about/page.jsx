@@ -54,15 +54,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section proof-strip about-proof">
-        {company.proof.map(([value, label]) => (
-          <div className="proof-item" key={label}>
-            <strong>{value}</strong>
-            <span>{label}</span>
-          </div>
-        ))}
-      </section>
-
       <section className="section about-capabilities">
         <div className="section-heading">
           <p className="section-kicker">Enterprise Advantages</p>

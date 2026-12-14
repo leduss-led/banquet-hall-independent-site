@@ -77,10 +77,6 @@ const styles = [
   }
 ];
 
-const proof = [
-  ...company.proof
-];
-
 const slugify = (title) =>
   title
     .toLowerCase()
@@ -149,15 +145,6 @@ export default function HomePage() {
           <span></span>
           Explore
         </div>
-      </section>
-
-      <section className="proof-strip" aria-label="Company proof">
-        {proof.map(([value, label]) => (
-          <div className="proof-item" key={label}>
-            <strong>{value}</strong>
-            <span>{label}</span>
-          </div>
-        ))}
       </section>
 
       <section className="section intro">

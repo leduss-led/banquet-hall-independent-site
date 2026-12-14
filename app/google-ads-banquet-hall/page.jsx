@@ -3,10 +3,8 @@ import {
   CheckCircle2,
   Factory,
   Globe2,
-  PackageCheck,
   Plane,
   ShieldCheck,
-  Sparkles,
   Timer,
   Wrench
 } from "lucide-react";
@@ -116,16 +114,6 @@ export default function GoogleAdsBanquetHallPage() {
           <Globe2 size={30} />
           <strong>Export Countries</strong>
           <span>Support for overseas venue projects</span>
-        </div>
-        <div className="ads-trust-item">
-          <PackageCheck size={30} />
-          <strong>12+ Years</strong>
-          <span>Commercial space design experience</span>
-        </div>
-        <div className="ads-trust-item">
-          <Sparkles size={30} />
-          <strong>1000+ Cases</strong>
-          <span>Banquet hall project references</span>
         </div>
       </section>
 
