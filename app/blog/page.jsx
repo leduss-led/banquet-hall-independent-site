@@ -37,24 +37,6 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <section className="section blog-summary-strip">
-        <div>
-          <SearchCheck size={24} />
-          <strong>{posts.length}</strong>
-          <span>SEO articles</span>
-        </div>
-        <div>
-          <BookOpenCheck size={24} />
-          <strong>3</strong>
-          <span>buyer-intent topic clusters</span>
-        </div>
-        <div>
-          <Sparkles size={24} />
-          <strong>AIO</strong>
-          <span>FAQ, quick answers and structured CTAs</span>
-        </div>
-      </section>
-
       {clusters.map((cluster) => (
         <section className="section blog-cluster" key={cluster}>
           <div className="section-heading">
@@ -66,7 +48,7 @@ export default function BlogPage() {
               .filter((post) => post.cluster === cluster)
               .map((post) => (
                 <article className="blog-card" key={post.slug}>
-                  <span>Article {post.id}</span>
+                  <span>Design guide</span>
                   <h3>{post.title}</h3>
                   <p>{post.intent}</p>
                   <small>{post.keyword}</small>
