@@ -229,7 +229,7 @@ export default function InquiryForm() {
           name="country"
           value={form.country}
           onChange={updateField}
-          placeholder="Malaysia, UAE, Saudi Arabia..."
+          placeholder="Enter your country or region"
         />
       </label>
 
