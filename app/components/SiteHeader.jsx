@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowRight, ChevronRight, MapPin, MessageCircle, Workflow } from "lucide-react";
-import { markets, megaServices, megaSolutions } from "../data/site";
+import { megaServices, megaSolutions } from "../data/site";
 import { company } from "../data/company";
 import LanguageSwitcher from "./LanguageSwitcher";
 
@@ -47,20 +47,10 @@ export default function SiteHeader() {
                   </a>
                 ))}
               </div>
-              <div className="mega-column mega-markets">
-                <span className="mega-label">Target Markets</span>
-                {markets.slice(0, 5).map((market) => (
-                  <a className="market-pill" href="/contact" key={market} role="menuitem">
-                    <MapPin size={14} />
-                    {market}
-                  </a>
-                ))}
-              </div>
             </div>
           </div>
         </div>
         <a href="/design-styles">Design Styles</a>
-        <a href="/projects">Projects</a>
         <a href="/blog">Blog</a>
         <a href="/about">About</a>
         <a href="/inquiry">Inquiry</a>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import StylePalette from "../components/StylePalette";
 import SiteHeader from "../components/SiteHeader";
 import { designStyles } from "../data/site";
 
@@ -20,8 +21,7 @@ export default function DesignStylesPage() {
           <p className="eyebrow">Design Style Gallery</p>
           <h1>Luxury Banquet Hall Styles for Different Venue Positioning</h1>
           <p>
-            Choose a style direction based on target customers, budget level, event type and
-            marketing positioning.
+            These images illustrate styles we can design for your venue. Choose the colours, materials and lighting you prefer.
           </p>
         </div>
       </section>
@@ -42,6 +42,7 @@ export default function DesignStylesPage() {
           </article>
         ))}
       </section>
+      <StylePalette />
     </main>
   );
 }

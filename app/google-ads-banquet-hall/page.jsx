@@ -13,7 +13,7 @@ import AdsLeadForm from "./AdsLeadForm";
 const serviceName = "One-Stop Banquet Hall Design & EPC Delivery";
 
 const heroPoints = [
-  "China design team + factory sourcing",
+  "Design team + factory sourcing",
   "Overseas installation support",
   "Quote-ready proposal for hotels and wedding venues"
 ];
@@ -44,7 +44,7 @@ export default function GoogleAdsBanquetHallPage() {
           <p className="ads-kicker">Google Ads Quote Page</p>
           <h1>{serviceName}</h1>
           <p className="ads-value">
-            Design, procurement and installation coordination from China for overseas banquet hall
+            Design, procurement and installation coordination for overseas banquet hall
             projects.
           </p>
 

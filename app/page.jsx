@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import InquiryForm from "./inquiry/InquiryForm";
 import SiteHeader from "./components/SiteHeader";
-import { caseStudies, markets } from "./data/site";
+import StylePalette from "./components/StylePalette";
 import { company } from "./data/company";
 
 const services = [
@@ -77,28 +77,21 @@ const styles = [
   }
 ];
 
-const slugify = (title) =>
-  title
-    .toLowerCase()
-    .replace(/&/g, "and")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-
 export default function HomePage() {
-  const featuredCase = caseStudies[0];
+
 
   return (
     <main>
       <SiteHeader />
       <h1 className="visually-hidden">
-        Дизайн и обновление банкетных залов в Казахстане
+        Дизайн и обновление банкетных залов
       </h1>
 
       <section className="hero">
         <Image
           className="hero-video"
           src="/assets/hero-banquet-epc-premium.png"
-          alt="Luxury banquet hall EPC design and construction by DINGSHENG"
+          alt="Luxury banquet hall EPC design and construction style reference"
           fill
           sizes="100vw"
           priority
@@ -106,10 +99,10 @@ export default function HomePage() {
         />
         <div className="hero-shade"></div>
         <div className="hero-content">
-          <p className="eyebrow">Решения для банкетных залов в Казахстане</p>
-          <h2>Дизайн и обновление банкетных залов в Казахстане</h2>
+          <p className="eyebrow">Идеи для вашего банкетного зала</p>
+          <h2>Дизайн и обновление банкетных залов</h2>
           <p className="hero-copy">
-            3D-дизайн, поставки из Китая, LED-экраны, свет, мебель и сопровождение
+            3D-дизайн, подбор материалов, LED-экраны, свет, мебель и сопровождение
             строительства для владельцев банкетных залов, ресторанов и отелей.
           </p>
           <div className="hero-points" aria-label="Core delivery strengths">
@@ -119,7 +112,7 @@ export default function HomePage() {
             </span>
             <span>
               <CheckCircle2 size={17} />
-              Поставки из Китая
+              Подбор материалов
             </span>
             <span>
               <CheckCircle2 size={17} />
@@ -131,8 +124,8 @@ export default function HomePage() {
               Получить EPC-предложение
               <ArrowRight size={18} />
             </a>
-            <a className="btn btn-secondary" href="/projects">
-              Смотреть проекты
+            <a className="btn btn-secondary" href="/design-styles#palette">
+              Выбрать стиль
               <ChevronRight size={18} />
             </a>
           </div>
@@ -153,7 +146,7 @@ export default function HomePage() {
           <h2>From concept to opening, one project partner for high-value banquet spaces.</h2>
         </div>
         <p>
-          {company.legalName} helps hotel owners, wedding venue operators and investors transform
+          {company.brandName} helps hotel owners, wedding venue operators and investors transform
           venue ideas into profitable event spaces. Our planning connects design, materials,
           construction, lighting, AV systems and operation support so the final venue is beautiful,
           buildable and commercially practical.
@@ -186,7 +179,7 @@ export default function HomePage() {
       <section id="styles" className="section dark-band">
         <div className="section-heading">
           <p className="section-kicker">Design Styles</p>
-          <h2>Visual themes that help venues sell the experience before the event starts.</h2>
+          <h2>Styles we can design for your venue.</h2>
         </div>
         <div className="style-grid">
           {styles.map((style) => (
@@ -201,88 +194,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="case" className="section case-section">
-        <div className="case-card">
-          <div className="case-content">
-            <p className="section-kicker">Featured Case Study</p>
-            <h2>{featuredCase.title}: turning high-aesthetic design into commercial value.</h2>
-            <p>
-              {featuredCase.summary}
-            </p>
-            <div className="case-metrics">
-              <span>
-                <strong>{featuredCase.area}</strong>
-                project area
-              </span>
-              <span>
-                <strong>{featuredCase.duration}</strong>
-                delivery period
-              </span>
-              <span>
-                <strong>2025</strong>
-                China project
-              </span>
-            </div>
-          </div>
-          <div className="case-media">
-            <video
-              src={featuredCase.video}
-              poster={featuredCase.image}
-              controls
-              muted
-              playsInline
-              preload="metadata"
-              aria-label={`${featuredCase.title} featured project video`}
-            />
-          </div>
-        </div>
-      </section>
-
-      <section className="section project-preview-section">
-        <div className="section-heading">
-          <p className="section-kicker">More Project Directions</p>
-          <h2>Show customers clear proof of what their banquet hall can become.</h2>
-        </div>
-        <div className="project-preview-grid">
-          {caseStudies.map((item) => (
-            <a className="project-preview-card link-card" href={`/projects/${slugify(item.title)}`} key={item.title}>
-              <div className="project-preview-media">
-                <Image src={item.image} alt={item.title} fill sizes="(max-width: 760px) 100vw, 25vw" />
-              </div>
-              <div className="project-preview-body">
-                <span>{item.type}</span>
-                <h3>{item.title}</h3>
-                <p>{item.summary}</p>
-              </div>
-            </a>
-          ))}
-        </div>
-        <div className="section-actions">
-          <a className="btn btn-primary" href="/projects">
-            View More Cases
-            <ArrowRight size={18} />
-          </a>
-          <a className="btn btn-dark" href="/services">
-            Explore Product Pages
-            <ChevronRight size={18} />
-          </a>
-        </div>
-      </section>
-
-      <section className="section markets">
-        <div className="section-heading">
-          <p className="section-kicker">Target Markets</p>
-          <h2>Prepared for hotel, wedding venue and EPC projects across key overseas markets.</h2>
-        </div>
-        <div className="market-list">
-          {markets.map((market) => (
-            <span key={market}>
-              <MapPin size={17} />
-              {market}
-            </span>
-          ))}
-        </div>
-      </section>
+      <StylePalette />
 
       <section id="contact" className="contact-section">
         <div className="contact-copy">
@@ -306,44 +218,6 @@ export default function HomePage() {
         <InquiryForm />
       </section>
 
-      <section className="map-section home-map-section">
-        <div className="map-copy">
-          <p className="section-kicker">Company Location</p>
-          <h2>Find DINGSHENG's Foshan project office on the map.</h2>
-          <div className="map-address-card">
-            <span className="map-card-icon">
-              <Building2 size={22} />
-            </span>
-            <div>
-              <strong>{company.legalName}</strong>
-              <p>{company.addressCn}</p>
-              <p>{company.addressEn}</p>
-            </div>
-          </div>
-          <div className="map-actions">
-            <a className="btn btn-primary" href={company.mapSearch} target="_blank" rel="noreferrer">
-              <Navigation size={18} />
-              Open in OpenStreetMap
-            </a>
-            <a className="btn btn-dark" href="/contact">
-              Contact Office
-              <ExternalLink size={16} />
-            </a>
-          </div>
-        </div>
-        <div className="map-frame-wrap">
-          <iframe
-            title="DINGSHENG Foshan office location map"
-            src={company.mapEmbed}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-          <a className="map-source-link" href={company.mapLarge} target="_blank" rel="noreferrer">
-            View larger map
-            <ExternalLink size={14} />
-          </a>
-        </div>
-      </section>
     </main>
   );
 }

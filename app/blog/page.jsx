@@ -15,7 +15,7 @@ const clusterDescriptions = {
   "Design, Lighting, Layout and System Selection":
     "Practical guides for layout, ceiling, stage, lighting, AV, materials and venue operation.",
   "Renovation, Markets and Application Scenarios":
-    "Hotel ballroom renovation, country market pages and scenario-based decision content."
+    "Hotel ballroom renovation, layout planning and event formats."
 };
 
 export default function BlogPage() {
@@ -32,8 +32,7 @@ export default function BlogPage() {
           <p className="eyebrow">SEO Resource Center</p>
           <h1>Banquet Hall Design, EPC & Renovation Guides</h1>
           <p>
-            110 English B2B articles planned for Google SEO, AI Overview and overseas buyer
-            decision searches.
+            Explore guides to layout, lighting, materials and venue planning.
           </p>
         </div>
       </section>
@@ -41,7 +40,7 @@ export default function BlogPage() {
       <section className="section blog-summary-strip">
         <div>
           <SearchCheck size={24} />
-          <strong>110</strong>
+          <strong>{posts.length}</strong>
           <span>SEO articles</span>
         </div>
         <div>

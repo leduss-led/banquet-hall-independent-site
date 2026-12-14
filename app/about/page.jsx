@@ -4,9 +4,9 @@ import SiteHeader from "../components/SiteHeader";
 import { company } from "../data/company";
 
 export const metadata = {
-  title: "About DINGSHENG | Guangdong Dingsheng Design Co., Ltd.",
+  title: "About DINGSHENG | DINGSHENG",
   description:
-    "Learn about Guangdong Dingsheng Design Co., Ltd., a Foshan-based banquet hall design and project delivery company with design, construction, operation and supply chain capabilities."
+    "Learn about DINGSHENG, a specialist banquet hall design and project delivery company with design, construction, operation and supply chain capabilities."
 };
 
 const capabilities = [
@@ -14,7 +14,7 @@ const capabilities = [
   ["Banquet Hall Design", "Modular design elements, ceiling language, stage, lighting scenes and soft decoration.", UsersRound],
   ["Direct Construction Control", "Experienced construction team with hidden works control and no outsourcing mindset.", Hammer],
   ["Operation Empowerment", "Venue planning, staff workflow training, marketing planning and short-video operation support.", Globe2],
-  ["Foshan Supply Chain", "Located in China's building materials hub for ceramic, metal, stone, lighting and interior resources.", Factory]
+  ["Materials Selection", "Choose ceramics, metals, stone and lighting to suit your venue.", Factory]
 ];
 
 export default function AboutPage() {
@@ -26,11 +26,8 @@ export default function AboutPage() {
         <div className="subpage-shade" />
         <div className="subpage-hero-content">
           <p className="eyebrow">Company Introduction</p>
-          <h1>{company.legalName}</h1>
-          <p>
-            A Foshan-based professional design company focused on full-process hotel banquet hall,
-            wedding venue and high-end commercial space delivery.
-          </p>
+          <h1>{company.brandName}</h1>
+          <p>We design banquet halls around your preferred style, event programme and floor plan.</p>
         </div>
       </section>
 
@@ -40,12 +37,7 @@ export default function AboutPage() {
           <h2>From spatial storytelling to project delivery and operation value.</h2>
         </div>
         <div>
-          <p>
-            {company.chineseName} is located in Foshan, Guangdong, known as China's building
-            materials hub. The company focuses on full-scale hotel banquet hall projects and
-            provides integrated solutions from concept planning and design implementation to
-            construction landing, procurement coordination and post-opening support.
-          </p>
+          <p>Choose a palette and tell us how guests will use your venue. We can develop the ceremony backdrop, lighting and finishes around that brief.</p>
           <p>
             The design philosophy is "{company.philosophy}". Through precise design language,
             DINGSHENG helps venue owners express brand stories, improve guest experience and turn

@@ -5,7 +5,7 @@ import InquiryForm from "./InquiryForm";
 export const metadata = {
   title: "Project Inquiry | DINGSHENG Banquet Hall Design Solution",
   description:
-    "Submit your banquet hall, wedding venue, hotel ballroom renovation or event center project inquiry to Guangdong Dingsheng Design Co., Ltd."
+    "Submit your banquet hall, wedding venue, hotel ballroom renovation or event center project inquiry to DINGSHENG"
 };
 
 export default function InquiryPage() {

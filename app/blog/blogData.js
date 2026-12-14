@@ -5,6 +5,10 @@ const contentDir = path.join(process.cwd(), "content", "blog");
 const indexPath = path.join(contentDir, "leduss-110-blog-index.csv");
 const packPath = path.join(contentDir, "leduss-110-seo-blog-content-pack.md");
 
+// Exclude location-specific and former case-study material from public guides.
+const archivedTopic = /case[ -]stud(?:y|ies)|Malaysia|Saudi[ -]Arabia|Kazakhstan|Uzbekistan|Qatar|Indonesia|Thailand|Vietnam|Turkey|India\b|Central Asia|Dubai|UAE|Middle East|Guangzhou|Hangzhou|Wuhan|Shanghai|Chengdu|Shenzhen|Nanjing|Xiamen|Zhengzhou|Qingdao|Foshan|\bChina\b/i;
+const projectMeasurement = /\d[\d.,]*\s*(?:square\s*(?:met(?:er|re)|feet|foot)|sq\.?\s*(?:ft|m)\b|m²|sqm\b|meters?\b|metres?\b)|\b(?:19|20)\d\d\b/i;
+
 function parseCsvLine(line) {
   return [...line.matchAll(/"([^"]*)"/g)].map((match) => match[1]);
 }
@@ -15,6 +19,7 @@ export function getBlogIndex() {
     .trim()
     .split("\n")
     .slice(1)
+    .filter((line) => !archivedTopic.test(line) && !projectMeasurement.test(line))
     .map((line, index) => {
       const [title, keyword, intent, slug, cluster] = parseCsvLine(line);
       return {
@@ -39,11 +44,13 @@ export function getArticleBySlug(slug) {
 
   const pack = readFileSync(packPath, "utf8");
   const articles = pack.split(/\n---\n\n## Article \d+\n\n/g).slice(1);
-  const markdown = articles.find((article) => article.includes(`**URL Slug:** ${item.slug}`));
+  const source = articles.find((article) => article.includes(`**URL Slug:** ${item.slug}`));
 
-  if (!markdown) {
+  if (!source) {
     return null;
   }
+
+  const markdown = source.split("\n").filter((line) => !archivedTopic.test(line) && !projectMeasurement.test(line)).join("\n");
 
   const meta = {
     seoTitle: markdown.match(/\*\*SEO Title:\*\* (.+)/)?.[1]?.trim(),

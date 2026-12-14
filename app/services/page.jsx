@@ -5,9 +5,9 @@ import { serviceDetails } from "../data/site";
 import { company } from "../data/company";
 
 export const metadata = {
-  title: "One-Stop China Banquet Hall EPC Design, Procurement & Global Installation | DINGSHENG",
+  title: "One-Stop Banquet Hall EPC Design, Procurement & Global Installation | DINGSHENG",
   description:
-    "DINGSHENG provides one-stop banquet hall EPC delivery from Chinese designers, engineers, factory procurement and Chinese installation teams for overseas projects."
+    "DINGSHENG provides one-stop banquet hall EPC delivery from Designers, engineers, factory procurement and installation teams for overseas projects."
 };
 
 export default function ServicesPage() {
@@ -19,10 +19,10 @@ export default function ServicesPage() {
         <div className="subpage-shade" />
         <div className="subpage-hero-content">
           <p className="eyebrow">Services & Product Pages</p>
-          <h1>China-Based One-Stop Banquet Hall EPC Delivery Worldwide</h1>
+          <h1>One-Stop Banquet Hall EPC Delivery Worldwide</h1>
           <p>
-            Chinese designers and engineers create the plan, China factories handle material sourcing,
-            and experienced Chinese installation teams travel overseas for on-site construction. One
+            Designers and engineers create the plan, suppliers handle material sourcing,
+            and experienced installation teams travel overseas for on-site construction. One
             company manages design, procurement, coordination, installation and handover, with no
             middlemen or multiple supplier communication.
           </p>

@@ -6,7 +6,7 @@ import { company } from "../data/company";
 export const metadata = {
   title: "Contact DINGSHENG | Banquet Hall Project Consultation",
   description:
-    "Contact Guangdong Dingsheng Design Co., Ltd. for banquet hall design, construction, hotel ballroom renovation and project delivery support."
+    "Contact DINGSHENG for banquet hall design, construction, hotel ballroom renovation and project delivery support."
 };
 
 export default function ContactPage() {
@@ -31,10 +31,6 @@ export default function ContactPage() {
               {company.email}
             </a>
             <span>
-              <MapPin size={18} />
-              {company.addressEn}
-            </span>
-            <span>
               <MessageCircle size={18} />
               WeChat: {company.wechat}
             </span>
@@ -45,49 +41,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="map-section">
-        <div className="map-copy">
-          <p className="section-kicker">Foshan Project Office</p>
-          <h2>Visit our Foshan banquet space design office.</h2>
-          <div className="map-address-card">
-            <span className="map-card-icon">
-              <Building2 size={22} />
-            </span>
-            <div>
-              <strong>{company.legalName}</strong>
-              <p>{company.addressCn}</p>
-              <p>{company.addressEn}</p>
-            </div>
-          </div>
-          <div className="map-actions">
-            <a className="btn btn-primary" href={company.mapSearch} target="_blank" rel="noreferrer">
-              <Navigation size={18} />
-              Open in OpenStreetMap
-            </a>
-            <a className="btn btn-dark" href={company.whatsappHref} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={18} />
-              Confirm Visit
-            </a>
-          </div>
-        </div>
-        <div className="map-frame-wrap">
-          <iframe
-            title="DINGSHENG Foshan office map on OpenStreetMap"
-            src={company.mapEmbed}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-          <a
-            className="map-source-link"
-            href={company.mapLarge}
-            target="_blank"
-            rel="noreferrer"
-          >
-            View larger map
-            <ExternalLink size={14} />
-          </a>
-        </div>
-      </section>
     </main>
   );
 }
